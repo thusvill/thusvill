@@ -22,7 +22,7 @@
 ## Specialized Toolkit
 <p align="left">
   <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=cpp,cs,py,swift,dart,flutter,apple,visualstudio,cmake,git,github,linux" />
+    <img src="https://skillicons.dev/icons?i=cpp,cs,py,swift,dart,flutter,r" />
   </a>
 </p>
 
@@ -33,8 +33,8 @@
 <table border="0">
   <tr>
     <td width="50%" align="center" valign="top">
-      <a href="https://github.com/thusvill/VectorVertex">
-        <img src="https://raw.githubusercontent.com/thusvill/VectorVertex/main/thumbnail.png" width="100%" style="max-width:400px;" alt="VectorVertex">
+      <a href="https://github.com/thusvill/VectorVertexOld">
+        <img src="vectorvertex.png" width="100%" style="max-width:400px;" alt="VectorVertex">
       </a>
       <br />
       <b>VectorVertex</b><br />
@@ -54,26 +54,15 @@
   <tr>
   <td width="50%" align="center" valign="top">
       <a href="https://github.com/thusvill/GlowPlayer">
-        <img src="https://raw.githubusercontent.com/thusvill/LiveWallpaperMacOS/main/thumbnail.png" width="100%" style="max-width:400px;" alt="GlowPlayer">
+        <img src="glowplayer.png" width="100%" style="max-width:400px;" alt="GlowPlayer">
       </a>
       <br />
       <b>GlowPlayer</b><br />
       <i>Audio Player</i>
     </td>
     <td width="50%" align="center" valign="top">
-      <a href="https://github.com/thusvill/YTMusicDownloader">
-        <img src="https://raw.githubusercontent.com/thusvill/LiveWallpaperMacOS/main/thumbnail.png" width="100%" style="max-width:400px;" alt="YTMusicDownloader">
-      </a>
-      <br />
-      <b>YTMusic Downloader</b><br />
-      <i>YTDLP interface for music downloads</i>
-    </td>
-    </tr>
-    <br>
-    <tr>
-    <td width="50%" align="center" valign="top">
       <a href="https://github.com/thusvill/dm-builds">
-        <img src="https://raw.githubusercontent.com/thusvill/LiveWallpaperMacOS/main/thumbnail.png" width="100%" style="max-width:400px;" alt="DarkMission">
+        <img src="darkmission.png" width="100%" style="max-width:400px;" alt="DarkMission">
       </a>
       <br />
       <b>DarkMission</b><br />
