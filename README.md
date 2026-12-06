@@ -33,7 +33,7 @@
 <table border="0">
   <tr>
     <td width="50%" align="center" valign="top">
-      <a href="https://github.com/thusvill/VectorVertexOld">
+      <a href="https://github.com/thusvill/vectorvertexpublic">
         <img src="vectorvertex.png" width="100%" style="max-width:400px;" alt="VectorVertex">
       </a>
       <br />
